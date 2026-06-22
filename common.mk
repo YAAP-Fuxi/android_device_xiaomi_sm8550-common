@@ -237,11 +237,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/keylayout/uinput-goodix.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/uinput-goodix.kl
 
-# Lineage Health
-$(call soong_config_set_bool,lineage_health,charging_control_supports_bypass,false)
-
+# Health
 PRODUCT_PACKAGES += \
-    vendor.lineage.health-service.default
+    android.hardware.health-service.default
 
 # Network
 PRODUCT_PACKAGES += \
@@ -279,8 +277,8 @@ PRODUCT_PACKAGES += \
     TelephonyOverlayCommon \
     WifiOverlayCommon
 
-PRODUCT_PACKAGES += \
-    LineageResXiaomi
+# PRODUCT_PACKAGES += \
+#     LineageResXiaomi
 
 # Partitions
 PRODUCT_PACKAGES += \
